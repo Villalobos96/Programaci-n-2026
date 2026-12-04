@@ -36,7 +36,7 @@ def promedio_examen_nativo(filas: list) -> float:
     for lista in filas:
         total += lista
         cantidad += 1
-    return total / cantidad if cantidad > 0 else 0.0
+    return total / cantidad if cantidad >= 70 else 70
 
 
 lista = [60,50,75,90,100]
