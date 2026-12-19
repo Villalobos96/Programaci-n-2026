@@ -36,10 +36,44 @@ Revisamos:  python comprobar.py
 """
 
 # Escribimos TODO nuestro código debajo de esta línea
+def a_gwh(kwh):
+     gwh = kwh / 1000000
+     return round(gwh, 1)
+
+
+def pedir_anio(minimo, maximo):
+     while True:
+          anio = input("Ingrese un año: ")
+          if anio == "":
+               print("Error: no se ingreso un ano correcto: ")
+               
+          else:
+               try:
+                    anio = int(anio)
+                    if anio >= minimo and anio <= maximo:
+                         return anio
+                    else:
+                         print("Error: el año ingresado no esta dentro del rango permitido.")
+               except ValueError:
+                    print("Error: no se ingreso un año correcto: ")
+                    
+                    
+          
+          
+
 
 
 
 
 if __name__ == "__main__":
-     pass
+     print("\nResultado de la conversión: ", a_gwh(4562000))  # Esperamos 4.6
+     print("\nResultado de la conversión: ", a_gwh(392455836))
+     print("\nResultado de la conversión: ", a_gwh(49000))
+
+     print("\nResultado de la función pedir_anio: ", pedir_anio(2019, 2025))
+     
+     
+     
+     
+
      #TODO Aquí va el código de pruebas de este modulo

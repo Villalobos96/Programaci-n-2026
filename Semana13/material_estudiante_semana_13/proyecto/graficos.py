@@ -56,17 +56,5 @@ if __name__ == "__main__":
     
     
 
-def graficar_periodo(df):
-  serie_x = "Año"
-  filtro = ["Nacimientos", "Defunciones"]  
-  grafico = df.plot(x = serie_x, y = filtro,
-                title = "Nacimientos y defunciones en Costa Rica",
-                xlabel="Año", ylabel="Cantidad",
-                figsize=(10, 6))
-  return grafico 
 
-if __name__ == "__main__":
-    from datos import graficar_periodo
-    df =preparar_datos()
-    print("\nResumen:", graficar_periodo(df))
   
